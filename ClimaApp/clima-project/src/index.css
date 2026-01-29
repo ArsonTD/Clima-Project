@@ -1,0 +1,24 @@
+:root {
+  --white: #fff;
+  --primary: #f59e0b;
+  --secondary: #178273;
+  --alert: #f87070;
+}
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-image: url('/Noruega.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  color: var(--white);
+  font-size: 2rem;
+  margin: 0;
+  padding: 0;
+}
